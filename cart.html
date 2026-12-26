@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang — HPKita</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">HPKita · Keranjang belanja</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">H</span> HPKita</a>
+    <nav><a href="index.html#produk">Lanjut belanja</a></nav>
+    <a class="cart-toggle" href="cart.html" aria-current="page">Keranjang <span id="cart-count">0</span></a>
+  </header>
+  <main class="checkout-page">
+    <a class="back-link" href="index.html#produk">← Kembali ke toko</a>
+    <h1>Keranjang belanja</h1>
+    <p class="page-intro">Periksa pilihan HP kamu sebelum lanjut ke pembayaran.</p>
+    <section class="empty-page" id="cart-empty" hidden>
+      <h2>Keranjang masih kosong</h2>
+      <a class="button-link" href="index.html#produk">Lihat produk</a>
+    </section>
+    <div class="cart-layout" id="cart-content">
+      <section class="cart-list" id="cart-items" aria-label="Produk di keranjang"></section>
+      <aside class="order-card">
+        <h2>Ringkasan belanja</h2>
+        <div class="total"><span>Total</span><strong id="cart-total">Rp0</strong></div>
+        <button class="checkout" id="checkout" type="button">Pilih pembayaran</button>
+        <small>Biaya pengiriman dihitung terpisah.</small>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>

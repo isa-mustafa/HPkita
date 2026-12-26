@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran — HPKita</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">HPKita · Pembayaran</div>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">H</span> HPKita</a>
+    <nav><a href="cart.html">Kembali ke keranjang</a></nav>
+    <a class="cart-toggle" href="cart.html">Keranjang <span id="cart-count">0</span></a>
+  </header>
+  <main class="checkout-page">
+    <a class="back-link" href="cart.html">← Kembali ke keranjang</a>
+    <h1>Pilih metode pembayaran</h1>
+    <p class="page-intro">Isi data penerima dan pilih cara pembayaran.</p>
+    <section class="empty-page" id="payment-empty" hidden>
+      <h2>Belum ada barang untuk dibayar</h2>
+      <a class="button-link" href="index.html#produk">Pilih produk</a>
+    </section>
+    <div class="payment-layout" id="payment-content">
+      <form class="payment-form" id="payment-form">
+        <section class="form-box">
+          <h2>Data penerima</h2>
+          <label>Nama lengkap<input name="name" autocomplete="name" required></label>
+          <label>Nomor telepon<input name="phone" type="tel" autocomplete="tel" required placeholder="08xxxxxxxxxx"></label>
+          <label>Alamat pengiriman<textarea name="address" rows="3" required></textarea></label>
+        </section>
+        <fieldset class="form-box payment-options">
+          <legend>Metode pembayaran</legend>
+          <label class="payment-option"><input type="radio" name="method" value="Transfer bank" checked><span><strong>Transfer bank</strong><small>BCA, Mandiri, BNI, atau BRI</small></span></label>
+          <label class="payment-option"><input type="radio" name="method" value="QRIS"><span><strong>QRIS</strong><small>Bayar dengan aplikasi pembayaran pilihanmu</small></span></label>
+          <label class="payment-option"><input type="radio" name="method" value="E-wallet"><span><strong>E-wallet</strong><small>GoPay, OVO, atau DANA</small></span></label>
+          <label class="payment-option"><input type="radio" name="method" value="COD"><span><strong>Bayar di tempat (COD)</strong><small>Bayar saat pesanan diterima</small></span></label>
+        </fieldset>
+        <button class="checkout" type="submit">Buat pesanan</button>
+      </form>
+      <aside class="order-card">
+        <h2>Ringkasan pesanan</h2>
+        <div class="order-items" id="order-items"></div>
+        <div class="total"><span>Total</span><strong id="order-total">Rp0</strong></div>
+      </aside>
+    </div>
+    <section class="success-page" id="order-success" hidden aria-live="polite"></section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pilih smartphone favoritmu di HPKita.">
+  <title>HPKita — Toko HP</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Promo minggu ini: gratis ongkir untuk pembelian HP</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="HPKita beranda"><span class="brand-mark">H</span> HPKita</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#produk">Katalog HP</a>
+      <a href="#info">Info toko</a>
+    </nav>
+    <div class="header-actions">
+      <label class="search">
+        <span class="sr-only">Cari HP</span><span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Cari HP...">
+      </label>
+      <a class="cart-toggle" href="cart.html" aria-label="Buka keranjang">
+        Keranjang <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">GADGET PILIHANMU</span>
+        <h1>HP baru, <span>semangat baru.</span></h1>
+        <p>Cari smartphone yang cocok untuk kerja, belajar, dan hiburan sehari-hari.</p>
+        <a class="button-link" href="#produk">Lihat pilihan HP ↓</a>
+      </div>
+      <img src="images/hp-hero.png" alt="Samsung Galaxy A56 5G, OPPO Reno 13F, dan vivo V40 Lite" class="hero-image">
+    </section>
+
+    <section class="products" id="produk">
+      <div class="section-heading">
+        <div><span class="eyebrow">PILIHAN MINGGU INI</span><h2>HP untuk kamu</h2></div>
+        <label class="sort">Urutkan
+          <select id="sort">
+            <option value="featured">Pilihan kami</option>
+            <option value="low">Harga terendah</option>
+            <option value="high">Harga tertinggi</option>
+          </select>
+        </label>
+      </div>
+      <div class="filters" id="filters" aria-label="Filter jenis HP">
+        <button class="filter active" type="button" data-category="Semua">Semua</button>
+        <button class="filter" type="button" data-category="Android">Android</button>
+        <button class="filter" type="button" data-category="iPhone">iPhone</button>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>HP tidak ditemukan. Coba pencarian lain.</p>
+    </section>
+  </main>
+
+  <footer id="info">
+    <a class="brand" href="#"><span class="brand-mark">H</span> HPKita</a>
+    <span>Harga dan produk pada halaman ini merupakan contoh.</span>
+    <span>© <span id="year"></span> HPKita</span>
+  </footer>
+
+  <section class="photo-credit" aria-label="Kredit foto">
+    <p>Gambar produk merupakan gambar resmi sesuai masing-masing model smartphone.</p>
+    <details>
+      <summary>Sumber gambar produk</summary>
+      <ul>
+        <li>Samsung Galaxy A56 5G — Samsung Indonesia (<a href="https://www.samsung.com/id/">samsung.com/id</a>)</li>
+        <li>Redmi Note 14 — Xiaomi Indonesia (<a href="https://www.mi.co.id/id/product/redmi-note-14/">mi.co.id</a>)</li>
+        <li>OPPO Reno 13F — OPPO Indonesia (<a href="https://www.oppo.com/id/smartphones/series-reno/reno13-f-5g/">oppo.com/id</a>)</li>
+        <li>iPhone 15 — Apple (<a href="https://www.apple.com/id/iphone-15/specs/">apple.com/id</a>)</li>
+        <li>iPhone 16 — Apple (<a href="https://www.apple.com/id/iphone-16/specs/">apple.com/id</a>)</li>
+        <li>vivo V40 Lite — vivo Indonesia (<a href="https://www.vivo.com/id/products/v40-lite">vivo.com/id</a>)</li>
+      </ul>
+    </details>
+  </section>
+
+</body>
+</html>
